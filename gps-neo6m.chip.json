@@ -1,0 +1,15 @@
+{
+  "name": "gps-neo6m",
+  "author": "IoT Solution Development Team",
+  "pins": [
+    "",
+    "",
+    "",
+    "",
+    "VCC",
+    "GND",
+    "RX",
+    "TX"
+  ],
+  "controls": []
+}
